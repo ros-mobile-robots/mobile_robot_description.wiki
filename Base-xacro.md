@@ -12,7 +12,9 @@ The base:xacro adds the base link of the robot. The base link characteristics:
 
 **⚠️ The mesh file must be added inside the folder with the robot name, as shown in the package organization. The `package_name` and `robot_name` also **MUST** be set as a global property at the robot description file, as shown [here](https://github.com/pxalcantara/mobile_robot_description/blob/cde6cf40af38ee3017017e50c1074b3a251b3821/urdf/mobile_robot.urdf.xacro#L4).**
 
-Usage examples: 
+## Usage
+These are some examples of how to add this xacro to your robot file description. 
+ 
 - Generic 4 wheel robot [mobile_robot](https://github.com/pxalcantara/mobile_robot_description/blob/cde6cf40af38ee3017017e50c1074b3a251b3821/urdf/mobile_robot.urdf.xacro#L20):
 ```xml
   <!-- Base link -->
@@ -31,5 +33,19 @@ Usage examples:
 ```
 **ADD IMAGE**
 
-
+A flexible way of setting the base properties is using YAML config files and import them in your description files. To import this file into your robot description, you can add these lines:
+```xml
+  <xacro:property name="base_yaml" value="$(find ${package_name})/config/${robot_name}/base.yaml" />
+  <xacro:property name="base_props" value="${load_yaml(base_yaml)}"/>
+```
+Note that the `${package_name}` and `${robot_name}` are the values of the global `xacro:property` that must be set in your description files. After these lines, the `base_props` is a dictionary `xacro:property` that has the properties of the base_link and can be pass to the *base_prob* parameter of the xacro:base. The YAML file should be similar to this:
+```yaml
+base:
+  mass: 2.5               # Base mass in Kg
+  x_size: 0.3             # Dimension in x axis
+  y_size: 0.2             # Dimension in y axis
+  z_size: 0.05            # Dimension in z axis
+  mesh: ''                # Name of the mesh files. Leave it empty ('') to have a white base.
+```  
+For more details and references on how to import YAML files and the `xacro:property` dictionary, see the [Xacro Wiki](http://wiki.ros.org/xacro)
 
