@@ -1,4 +1,4 @@
-The base:xacro adds the base link of the robot. The base link characteristics:
+The **base:xacro** adds the base link of the robot. The base link characteristics:
 - **Name:** base_link;
 - **Collision:** Box;
 - **Visual:** Simple white box or mesh;
