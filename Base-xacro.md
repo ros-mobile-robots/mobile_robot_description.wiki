@@ -16,8 +16,10 @@ The **base:xacro** adds the base link of the robot. The base link characteristic
 ## Usage
 ### Axis Orientation Pattern
 
-This package defines the ***axis orientation pattern*** as the robot oriented to the positive side of the X-axis, as the figure shows:
-**ADD IMAGE**
+This package defines the ***axis orientation pattern*** as the robot oriented to the positive side of the X-axis, as the figure shows:  
+
+<img src="https://github.com/pxalcantara/mobile_robot_description/blob/master/docs/mobile_robot_axis.png" width="300">
+<img src="https://github.com/pxalcantara/mobile_robot_description/blob/master/docs/quimera_axis.png" width="300">
 
 ### Usage Examples
 These are some examples of how to add this xacro to your robot file description. 
@@ -30,7 +32,6 @@ These are some examples of how to add this xacro to your robot file description.
   </xacro:base> 
 
 ```
-**ADD IMAGE**
 - 4 wheel robot [quimera_robot](https://github.com/pxalcantara/mobile_robot_description/blob/cde6cf40af38ee3017017e50c1074b3a251b3821/urdf/quimera_robot.urdf.xacro#L20):
 ```xml
   <!-- Base link -->
@@ -38,9 +39,9 @@ These are some examples of how to add this xacro to your robot file description.
     <origin xyz="0 0 0" rpy="${pi/2} 0 -${pi/2}" />
   </xacro:base> 
 ```
-**ADD IMAGE**
+The default visual box of the mobile_robot and the mesh of the quimera_robot can be seen in the image above. 
 
-On the quimera_robot example, there are rotational transformations on Roll and Yaw. These adjustments can be necessary depending on the orientation and the choices made during the mesh modeling process on the CAD or 3D program. To use the other xacros is **very important** to make theses adjustments in order to follow the ***axis orientation pattern***.
+On the quimera_robot example, there are rotational transformations on Roll and Yaw. These adjustments can be necessary depending on the orientation and the choices made during the mesh modeling process on the CAD or 3D program. To use the other xacros is **very important** to make these adjustments in order to follow the ***axis orientation pattern***.
 
 ### Properties YAML File
 A flexible way of setting the base properties is using YAML config files and import them in your description files. To import this file into your robot description, you can add these lines:
