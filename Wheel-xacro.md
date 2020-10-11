@@ -126,7 +126,9 @@ wheel:
   y_offset: -0.056  # Offset distance on the y-axis in meters.
   z_offset: 0.008   # Offset distance on the z-axis in meters.
 ```
-As described on the config files, the quimera_robot has a different pair of wheels. The back_wheels are bigger and have mesh while the front_wheels are smaller and it's without mesh, as the image shows.  
+For more details and references on how to import YAML files and the `xacro:property` dictionary, see the [Xacro Wiki](http://wiki.ros.org/xacro)
+
+As described on the config files above, the quimera_robot has a different pair of wheels. The back_wheels are bigger and have mesh while the front_wheels are smaller and it's without mesh, as the image shows.  
 
 <img src="https://github.com/pxalcantara/mobile_robot_description/blob/master/docs/quimera_bottom.png" width="300">  
 
