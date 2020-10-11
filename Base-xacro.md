@@ -48,7 +48,7 @@ A flexible way of setting the base properties is using YAML config files and imp
   <xacro:property name="base_yaml" value="$(find ${package_name})/config/${robot_name}/base.yaml" />
   <xacro:property name="base_props" value="${load_yaml(base_yaml)}"/>
 ```
-Note that the `${package_name}` and `${robot_name}` are the values of the global `xacro:property` that must be set in your description files. After these lines, the `base_props` is a dictionary `xacro:property` that has the properties of the base_link and can be pass to the *base_prob* parameter of the xacro:base. The YAML file should be similar to this:
+Note that the `${package_name}` and `${robot_name}` are the values of the global `xacro:property` that must be set in your description files. After these lines, the `base_props` is a dictionary `xacro:property` that has the properties of the base_link and can be pass to the *base_prob* parameter of the **xacro:base**. The YAML file should be similar to this:
 ```yaml
 base:
   mass: 2.5               # Base mass in Kg
