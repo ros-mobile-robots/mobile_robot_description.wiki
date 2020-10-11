@@ -30,9 +30,9 @@ The **xacro:wheel** add a wheel link and joint to the differential robot. The **
 ### Joint Offset Pattern
 The offset distances are used to calculate the position of the joint. The images illustrate what is each offset distance.  
 
-<img src="https://github.com/pxalcantara/mobile_robot_description/blob/master/docs/z_offset.png" width="400">
+<img src="https://github.com/pxalcantara/mobile_robot_description/blob/master/docs/z_offset.png" width="300">
 <img src="https://github.com/pxalcantara/mobile_robot_description/blob/master/docs/x_offset.png" width="300">
-<img src="https://github.com/pxalcantara/mobile_robot_description/blob/master/docs/y_offset.png" width="400">
+<img src="https://github.com/pxalcantara/mobile_robot_description/blob/master/docs/y_offset.png" width="300">
 
 With the value of each offset distance, the position of the joint is calculated as:
 
