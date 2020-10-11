@@ -1,1 +1,1 @@
-In the **common_macro.urdf.xacro** there is this xacro to add a wheel link and joint to your differential robot.
+The ***xacro:wheel*** add a wheel link and joint to the differential robot. 
