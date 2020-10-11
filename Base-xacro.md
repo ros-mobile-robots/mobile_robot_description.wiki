@@ -13,6 +13,9 @@ The **base:xacro** adds the base link of the robot. The base link characteristic
 **⚠️ The mesh file must be added inside the folder with the robot name, as shown in the package organization. The `package_name` and `robot_name` also **MUST** be set as a global property at the robot description file, as shown [here](https://github.com/pxalcantara/mobile_robot_description/blob/cde6cf40af38ee3017017e50c1074b3a251b3821/urdf/mobile_robot.urdf.xacro#L4).**
 
 ## Usage
+This package assumes that the robot is oriented to the positive side of the X-axis, as the figure shows:
+**ADD IMAGE**
+ 
 These are some examples of how to add this xacro to your robot file description. 
  
 - Generic 4 wheel robot [mobile_robot](https://github.com/pxalcantara/mobile_robot_description/blob/cde6cf40af38ee3017017e50c1074b3a251b3821/urdf/mobile_robot.urdf.xacro#L20):
@@ -32,6 +35,8 @@ These are some examples of how to add this xacro to your robot file description.
   </xacro:base> 
 ```
 **ADD IMAGE**
+
+On the quimera_robot example, there are rotational transformations on Roll and Yaw. These adjustments can be necessary depending on the orientation and the choices made during the mesh modeling process on the CAD or 3D program. To use the other xacros is very important to make theses adjusts in order to follow the axis orientation pattern.
 
 A flexible way of setting the base properties is using YAML config files and import them in your description files. To import this file into your robot description, you can add these lines:
 ```xml
